@@ -1,3 +1,9 @@
+![SecureCryptSuite · An encryption and security toolkit](./docs/assets/readme-masthead.svg)
+
+The documentation covers the toolkit’s workflows, platform requirements, and implementation.
+
+---
+
 ---
 # 🔐 **SecureCrypt** – Enterprise-Grade Encryption & Security Suite
 
